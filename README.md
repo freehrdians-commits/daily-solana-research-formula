@@ -7,7 +7,7 @@
 Entry for the [make.fun bounty "The Daily Solana Research Formula"](https://make.fun/bounty/u-cukimbekk-the-daily-solana-research-formula-6210d10f) ($2, 10 paid places).
 
 `main.py` (Python standard library only, no network) writes the formula to
-`/output/entry.txt` — a 585-character, five-step daily loop a quantitative
+`/output/entry.txt` — a 586-character, five-step daily loop a quantitative
 research desk could put into production: named data sources, real signal
 thresholds, a named model, Telegram alerting with dedup and quiet hours, and
 fail-safe ops (retries, cached last-good data, a daily cost cap).
@@ -21,11 +21,11 @@ fail-safe ops (retries, cached last-good data, a daily cost cap).
 > else noise. 3) ANALYSE: GPT-4o ranks top 3 moves with sources. 4) ALERT:
 > Telegram @SolDeskBot only if score >=7/10; dedupe via 6h SQLite hash;
 > quiet 22:00-06:00 UTC unless +-8%. 5) OPS: retry 3x exp backoff, cache
-> last-good, cost cap $2/day, PagerDuty on 2 missed runs; Sunday review
+> last-good, cost cap $2/day, PagerDuty on 2+ missed runs; Sunday review
 > re-tunes thresholds.
 
 ## Run
 
 ```sh
-python3 main.py   # writes /output/entry.txt (585 chars)
+python3 main.py   # writes /output/entry.txt (586 chars)
 ```
